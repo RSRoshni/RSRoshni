@@ -1,5 +1,9 @@
 ## Hi there 👋
-
+Hi, I'm Roshni
+Biomedical Engineering (B.Tech) Student interested in Health data, 3D Bioprinting, and Machine Learning
+**Working with:** Python, OpenCV, scikit-image
+**Currently Building:** Small projects in Breast cancer classification and Cell viability prediction in extrusion bioprinting
+**Contact:** roshnisaro@gmail.com|[LinkedIn](https://www.linkedin.com/in/roshni-r-s-237388312/)
 <!--
 **RSRoshni/RSRoshni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
