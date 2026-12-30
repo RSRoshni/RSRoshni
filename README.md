@@ -2,6 +2,7 @@
 Hi, I'm Roshni
 Biomedical Engineering (B.Tech) Student interested in Health data, 3D Bioprinting, and Machine Learning
 **Working with:** Python, OpenCV, scikit-image
+**Projects:** - [Bioprinted line quality classification](https://github.com/RSRoshni/bioprint-line-quality): detecting defects in synthetic images of printed lines using OpenCV and a random forest.
 **Currently Building:** Small projects in Breast cancer classification and Cell viability prediction in extrusion bioprinting
 **Contact:** roshnisaro@gmail.com|[LinkedIn](https://www.linkedin.com/in/roshni-r-s-237388312/)
 <!--
